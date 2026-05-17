@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F6FC;
+}
+.blog-card {
+    width: 330px;
+    height: 402px;
+    margin-top: 120px;
+    margin-left: 120px;
+}
+.card-image {
+    width: 330px;
+    height: 160px;
+    display: block;
+}
+ .card-content {
+    width: 330px;
+    background-color: #fff;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 20px;   
+ }
+.author img {
+    margin-right: 12px;
+}
+
+.author-name, author img {
+    display: inline-block;
+}
+ .author,
+ .card-title,
+ .card-description,
+ .tertiary-button {
+    margin-bottom: 16px;
+ }
+
+ .author-name, .card-title {
+    color:#32343A
+ }
+
+ .author-name, .card-description {
+    font-size: 16px;
+ }
+
+ .author-name, .tertiary-button {
+    line-height: 100%;
+ }
+.card-description, .tertiary-button {
+    font-weight: 600;
+}
+ .author-name {
+    font-weight: 500;
+ }
+
+ .card-title, .tertiary-button {
+    font-size: 18px;
+ }
+
+ .card-title {
+    line-height: 150%;
+ }
+
+ .card-description {
+    font-weight: 400;
+    line-height: 165%;
+    color: #71747B;
+ }
+
+ .tertiary-button {
+    color: #1B54FE;
+    cursor: pointer;
+    background: none;
+ }
